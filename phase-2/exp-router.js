@@ -32,7 +32,6 @@
 // router.delete()-handles delete requests
 // router.use()-applies middleware to router-level routes
 
-
 //ROUTE ORGANISATION
 //1. USER ROUTES
 // const express=require("express");

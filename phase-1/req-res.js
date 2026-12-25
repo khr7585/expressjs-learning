@@ -64,18 +64,17 @@
 // const app = express();
 // app.use(express.json());
 // app.get("/user/:id", (req, res) => {
-//     console.log(req.params);   
-//     console.log(req.query);    
-//     console.log(req.method);   
-//     console.log(req.url);      
-//     console.log(req.headers);  
-//     console.log(req.ip);       
+//     console.log(req.params);
+//     console.log(req.query);
+//     console.log(req.method);
+//     console.log(req.url);
+//     console.log(req.headers);
+//     console.log(req.ip);
 //     res.send("Request received");
 // });
 // app.listen(3000, () => {
 //     console.log("Server running on port 3000");
 // });
-
 
 //RES-OBJECT
 //1.RES.SEND()-sends a response to the client
